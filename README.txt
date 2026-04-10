@@ -6,13 +6,12 @@ BreatheFireMod
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Требования:
-  • Script Hook V            — https://www.dev-c.com/gtav/scripthookv/
+  • Script Hook V            — http://www.dev-c.com/gtav/scripthookv/
   • Script Hook V .NET 3     — https://github.com/scripthookvdotnet/scripthookvdotnet-nightly/releases
 
 Установка:
   1. Установите Script Hook V и Script Hook V .NET в корень GTA V
   2. Скопируйте BreatheFireMod.dll в GTA V\scripts\
-  3. Папка создастся автоматически при первом запуске
 
 В GTA V\scripts\ должно быть:
   • BreatheFireMod.dll
@@ -24,10 +23,6 @@ BreatheFireMod
 Горячие клавиши:
   • J (зажать) — стрелять огнём из персонажа
   • J (отпустить) — остановить эффект
-
-Описание:
-  Мод позволяет вашему персонажу стрелять огнём изо рта.
-  Просто зажмите клавишу J, и из рта персонажа начнёт вырываться огонь!
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   ДЛЯ РАЗРАБОТЧИКОВ — папка "Source Code"
